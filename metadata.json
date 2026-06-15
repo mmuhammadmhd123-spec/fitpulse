@@ -1,0 +1,6 @@
+{
+  "name": "FitPulse",
+  "description": "Sleek fitness tracker and social challenges app with real-time progress tracking, live step counting, and community leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
